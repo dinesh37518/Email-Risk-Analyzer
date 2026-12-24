@@ -1,0 +1,16 @@
+# Email Risk Analyzer uses only Python's built-in standard library.
+# No third-party packages are required to run this project or its unit tests.
+#
+# Standard library modules used:
+# - argparse
+# - csv
+# - dataclasses
+# - ipaddress
+# - pathlib
+# - re
+# - sys
+# - typing
+# - unittest
+# - urllib.parse
+#
+# Tested on Python 3.14.3 (compatible with Python 3.8+).
